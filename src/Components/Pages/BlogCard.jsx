@@ -10,11 +10,11 @@ const BlogCard = ({ blog, deletable, handleDelete }) => {
     <div className="flex relative">
       <Link
         to={`/blog/${id}`}
-        className="max-w-sm mx-auto group transition hover:scale-105 hover:no-underline focus:no-underline dark:bg-gray-50"
+        className="max-w-sm mx-auto border border-primary rounded-lg group transition-all transform hover:scale-105 duration-300 ease-in-out  hover:no-underline focus:no-underline dark:bg-gray-50 cursor-pointer"
       >
         <img
           role="presentation"
-          className="object-cover w-full rounded h-44 dark:bg-gray-500"
+          className="object-cover w-full p-5 border-b rounded-t-lg border-primary bg-gray-50"
           src={cover_image || error}
         />
         <div className="p-6 space-y-2">
