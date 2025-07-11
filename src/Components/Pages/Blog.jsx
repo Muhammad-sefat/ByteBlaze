@@ -17,8 +17,8 @@ const Blog = () => {
     saveBlog(blog);
   };
   return (
-    <div className="max-w-4xl px-6 py-16 mx-auto space-y-12">
-      <article className="space-y-8 dark:bg-gray-100 dark:text-gray-900">
+    <div className="w-full px-6 md:px-12  py-16 mx-auto space-y-12 mt-12">
+      <article className="space-y-8">
         <div className="space-y-6">
           <h1 className="text-4xl font-bold md:tracking-tight md:text-5xl">
             {title}
@@ -35,13 +35,13 @@ const Blog = () => {
           </div>
         </div>
         {/* tabs */}
-        <div className="flex items-center -mx-4 overflow-x-auto overflow-y-hidden sm:justify-start flex-nowrap dark:bg-gray-100 dark:text-gray-800">
+        <div className="flex items-center gap-5 overflow-x-auto overflow-y-hidden sm:justify-start flex-nowrap">
           <Link
             to={""}
             onClick={() => setIndex(0)}
-            className={`flex items-center flex-shrink-0 px-5 py-3 space-x-2 ${
-              index === 0 ? "border border-b-0 bg-purple-500" : "border-b"
-            } dark:border-gray-600 dark:text-gray-600 rounded-md`}
+            className={`flex items-center flex-shrink-0 px-4 py-3 space-x-3 border border-purple-500 rounded-lg hover:bg-purple-500 hover:text-white ${
+              index === 0 ? "bg-purple-500 text-white border-purple-500" : ""
+            }`}
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -60,9 +60,9 @@ const Blog = () => {
           <Link
             to={"author"}
             onClick={() => setIndex(1)}
-            className={`flex items-center flex-shrink-0 px-5 py-3 space-x-2 ${
-              index === 1 ? "border border-b-0 bg-purple-500" : "border-b"
-            } dark:border-gray-600 dark:text-gray-600 rounded-md`}
+            className={`flex items-center flex-shrink-0 px-4 py-3 space-x-3 border border-purple-600 rounded-lg hover:bg-purple-600 hover:text-white ${
+              index === 1 ? "bg-purple-600 text-white border-purple-600" : ""
+            }`}
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -81,14 +81,13 @@ const Blog = () => {
           </Link>
           <div
             onClick={() => handleBtn(blog)}
-            className="bg-blue-400 p-2 rounded-full ml-5 hover:scale-105"
+            className="border border-purple-600 hover:bg-purple-500 hover:text-white p-3 rounded-full ml-2 hover:scale-105 transform transition-all duration-200 ease-in-out cursor-pointer"
           >
             <MdBookmarkAdd size={25}></MdBookmarkAdd>
           </div>
         </div>
         <Outlet></Outlet>
       </article>
-      <div></div>
     </div>
   );
 };

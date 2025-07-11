@@ -16,12 +16,12 @@ const NavBar = () => {
     }
   };
   return (
-    <div className="md:px-10 shadow-xl rounded-lg h-16 sticky">
-      <div className="navbar bg-base-100">
+    <div className="w-full px-6 md:px-10 shadow rounded-lg h-16 fixed top-0 left-0 z-10 bg-base-200">
+      <div className="navbar">
         <div className="flex-1">
-          <a className="btn btn-ghost text-3xl font-bold text-secondary gap-0">
+          <h2 className="text-3xl font-bold text-secondary gap-0">
             Byte<span className="text-primary">Blaze</span>
-          </a>
+          </h2>
         </div>
         <div className="flex-none space-x-4">
           <ul className="menu menu-horizontal px-1 font-bold text-lg space-x-4">

@@ -7,12 +7,12 @@ const Blogs = () => {
   const navigation = useNavigation();
   if (navigation.state === "loading") return <Loader></Loader>;
   return (
-    <section className="dark:bg-gray-100 dark:text-gray-800 py-5">
-      <div className="container max-w-6xl p-6 mx-auto space-y-6 sm:space-y-12">
+    <section className="py-5 mt-16">
+      <div className="container px-6 md:px-10 space-y-6">
         <a
           rel="noopener noreferrer"
           href="#"
-          className="block max-w-sm gap-3 mx-auto sm:max-w-full group hover:no-underline focus:no-underline lg:grid lg:grid-cols-12 dark:bg-gray-50"
+          className="block max-w-sm gap-3 mx-auto sm:max-w-full group lg:grid lg:grid-cols-12 border border-primary rounded-lg p-5"
         >
           <img
             src={blogs[0].cover_image}
